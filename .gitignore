@@ -1,7 +1,22 @@
-# dossier data renommé en backup pour une meilleure logique, c'est une sauvegarde pas un dossier de données à proprement parlé
+# Sauvegardes .bak (volumineuses, restent hors du dépôt)
 backup/
+# Données persistées du conteneur SQL Server
 mssql_server/
-
+# Fichiers Visual Studio / SSMS
+.vs/
+# Notes locales
 setup-environnement.md
 
-.vs/
+# Python
+.venv/
+__pycache__/
+
+# dbt
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+logs/
+.user.yml
+
+# Secrets
+.env

@@ -8,8 +8,8 @@
 --   Techniques  : UNION ALL, agrégats conditionnels, contrôle de cohérence
 -- =====================================================
 
---USE AdventureWorks2022;
---GO
+USE AdventureWorks2022;
+GO
 
 -- Volumétrie des tables du périmètre
 SELECT 'Sales.SalesOrderHeader' AS table_source, COUNT(*) AS nb_lignes FROM Sales.SalesOrderHeader
