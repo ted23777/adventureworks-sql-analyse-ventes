@@ -2,11 +2,11 @@
 
 Sur quoi repose réellement le chiffre d'affaires d'un distributeur de cycles : sur le volume de clients, sur une poignée de produits, ou sur un noyau restreint d'acheteurs ? Analyse T-SQL de 31 465 commandes sur trois ans.
 
-![alt text](<visuels/visu_results_sql_adventureworks_analyse.gif>)
+![alt text](docs/visu_results_sql_adventureworks_analyse.gif)
 
 # Le contexte
 
-AdventureWorks Cycles distribue des vélos et des accessoires sur trois continents, par deux canaux : un réseau de revendeurs et un site de vente en ligne. La base transactionnelle couvre 31 465 commandes passées entre le 31 mai 2011 et le 30 juin 2014.
+AdventureWorks Cycles distribue des vélos et des accessoires sur trois continents, par deux canaux : un réseau de revendeurs et un site de vente en ligne. La base transactionnelle couvre 31 465 commandes passées entre le 31 mai 2011 et le 30 juin 2015.
 
 La question que se poserait une direction commerciale devant ce portefeuille n'est pas « combien avons-nous vendu », mais où se concentre la valeur, et qu'est-ce qui la met en risque. Un chiffre d'affaires porté par quelques comptes ne se pilote pas comme un chiffre d'affaires réparti : les leviers ne sont pas les mêmes, et l'exposition non plus.
 
@@ -114,7 +114,7 @@ Base **AdventureWorks2022**, version OLTP, restaurée dans un conteneur SQL Serv
 ## Les scripts
  
 ```
-sql/
+scripts/sql/
 ├── 01_exploration.sql            Périmètre, contrôles de cohérence, valeurs manquantes
 ├── 02_ca_par_annee.sql           Évolution annuelle et mensuelle, comparaison N-1
 ├── 03_top_produits.sql           CA, marge brute, concentration, double classement
